@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Мёртвый эфир VII — Последний рейс | Скачать игру</title>
+<meta name="theme-color" content="#0a0e0e">
+<meta name="description" content="Одиночный шутер о спасателях базы «Маяк» в Припяти. Скачай версию 7.1 для Windows, смотри трейлеры и фильм «Два коротких».">
+<link rel="icon" href="images/signal.svg">
+<link rel="preload" as="image" href="images/zone.webp">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/oswald-cyrillic-wght-normal.woff2">
+<link rel="stylesheet" href="main.css">
+<script defer src="station.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+ <symbol id="go" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3.9q0-1.6 1.5-.8L21 11.2q1.2.8 0 1.6L7.5 21q-1.5.8-1.5-.9Z"/></symbol>
+ <symbol id="stop" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4h5v16H5zm9 0h5v16h-5z"/></symbol>
+ <symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="m2 5 8-1.3V11H2Zm9.5-1.5L22 2v9H11.5ZM2 12.5h8v7.8L2 19Zm9.5 0H22V22l-10.5-1.5Z"/></symbol>
+ <symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+ <symbol id="bars" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+</svg>
+<header id="head">
+ <div class="wrap top">
+  <a class="brand" href="#home" aria-label="Мёртвый эфир. Начало"><img width="42" height="42" src="images/signal.svg" alt="">Мёртвый эфир</a>
+  <nav id="nav" aria-label="Основное меню">
+   <a href="#home" aria-current="location">Главная</a>
+   <a href="#movies">Видео</a>
+   <a href="#updates">Обновления</a>
+   <a href="#story">История</a>
+   <a href="#help">Помощь</a>
+  </nav>
+  <a class="download-link" href="files/Dead-Air-7.1.exe" download><svg class="ico"><use href="#down"/></svg>Скачать<span> игру</span></a>
+  <button id="hamburger" aria-label="Меню" aria-controls="nav" aria-expanded="false"><svg class="ico"><use href="#bars"/></svg></button>
+ </div>
+</header>
+<main>
+<section id="home" class="hero" aria-label="Мёртвый эфир VII">
+ <div class="art"></div>
+ <div class="wrap heroInner">
+  <div class="lead">
+   <a class="version" href="#updates"><b>Версия 7.1</b><i></i> Последний рейс</a>
+   <h1><img src="images/title.svg" alt="Мёртвый эфир VII" width="500" height="252"></h1>
+   <p>Постапокалиптический шутер с открытым миром. Исследуй Припять, отбивайся от мутантов и спаси десятерых выживших.</p>
+   <div class="actions">
+    <a class="btn primary" href="files/Dead-Air-7.1.exe" download><svg class="ico"><use href="#down"/></svg>Скачать игру</a>
+    <button class="btn ghost" data-video="7"><svg class="ico"><use href="#go"/></svg>Смотреть трейлер</button>
+   </div>
+   <div class="platform"><svg class="ico"><use href="#win"/></svg>Windows x64 <em></em> 18,8 МБ <em></em> Бесплатно</div>
+  </div>
+  <button class="radio" id="radio" aria-label="Включить музыку из меню игры" aria-pressed="false" title="Музыка из главного меню">
+   <span class="radioicon"><svg class="ico"><use href="#go"/></svg></span>
+   <span class="frequency"><span>Радио «Маяк»</span><strong>144,7 МГц</strong></span>
+   <span class="wave" aria-hidden="true"></span>
+  </button>
+  <audio id="theme" preload="none" loop src="media/theme.mp3"></audio>
+ </div>
+</section>
+<section class="wrap block" id="movies" aria-labelledby="video-title">
+ <div class="section-top">
+  <h2 id="video-title">Видеоархив</h2>
+  <div class="filter" role="group" aria-label="Фильтр видео">
+   <button data-filter="all" aria-pressed="true">Все</button><button data-filter="trailer" aria-pressed="false">Трейлеры</button><button data-filter="film" aria-pressed="false">Фильм</button>
+  </div>
+ </div>
+ <div class="posters" id="posters"></div>
+ <button class="more" id="showMore" aria-controls="posters" aria-expanded="false">Показать ещё</button>
+</section>
+<section class="wrap block" id="updates" aria-labelledby="updates-title">
+ <div class="section-top"><h2 id="updates-title">Обновления</h2></div>
+ <div class="history">
+  <div id="versions" role="group" aria-label="Выбери версию игры"></div>
+  <article id="release" aria-live="polite"></article>
+ </div>
+</section>
+<section id="story" class="block story" aria-labelledby="story-title">
+ <div class="wrap">
+  <div class="story-copy">
+   <h2 id="story-title">История</h2>
+   <p>Вечером в Припяти разом погасли все окна. Несколько секунд на каждой радиочастоте звучал один и тот же голос. Он повторял адрес гостиницы «Полесье». Потом пришёл первый выброс.</p>
+   <p>Тех, кто успел спуститься в подвалы, спасли толстые стены. На улицах остались мутанты, в пустых квартирах зазвонили отключённые телефоны. Спасатели развернули штаб «Маяк» в старой пожарной части.</p>
+   <p>Твой позывной — Ворон. На частоте 144,7 МГц дежурный поймал десять сигналов из Междуречья. Егерь оставил у ворот машину. В баках хватит горючего на последний рейс.</p>
+   <button class="btn ghost" data-video="film"><svg class="ico"><use href="#go"/></svg>Фильм «Два коротких»</button>
+  </div>
+ </div>
+</section>
+<section class="block wrap help" id="help" aria-labelledby="help-title">
+ <h2 id="help-title">Перед выездом</h2>
+ <div class="qa">
+  <details open><summary>Как скачать и запустить игру?</summary><p>Скачай <a href="files/Dead-Air-7.1.exe" download>Dead-Air-7.1.exe</a> и запусти файл в 64-разрядной Windows. Устанавливать игру не нужно. Для запуска нужны Microsoft Edge WebView2 Runtime и поддержка WebGL 2. Сюжет, озвучка и музыка уже внутри. Можно играть без интернета.</p></details>
+  <details><summary>Останутся ли сохранения из версии VII?</summary><p>Да. Версия 7.1 использует тот же локальный профиль Windows. Запусти игру под прежней учётной записью на том же компьютере и продолжи кампанию. Профиль хранится в <code>%LOCALAPPDATA%&#92;DeadAir&#92;V7&#92;Profile</code>.</p></details>
+  <details><summary>Как начать спасение выживших?</summary><p>На базе «Маяк» поговори с Егерем и возьми задание. Подойди к машине, нажми <kbd>E</kbd> и выбери «Открытый мир». На карте отмечены дома выживших. Перенеси каждого до машины. У южного КПП нажми <kbd>E</kbd> за рулём, чтобы вернуться. Можно сделать несколько рейсов.</p></details>
+  <details><summary>Какие клавиши пригодятся?</summary><div id="keys"></div></details>
+  <details><summary>Где переждать выброс?</summary><p>Как только штаб даст предупреждение, ищи на карте ближайшее убежище. Спустись в подвал по указателям и дождись отбоя. В квартире и на станции метро выброс всё равно достанет.</p></details>
+ </div>
+</section>
+</main>
+<footer><div class="wrap foot"><a class="brand" href="#home"><img src="images/signal.svg" alt="" width="34" height="34">Мёртвый эфир</a><span>Последний рейс · Версия 7.1</span><a href="#home">Наверх</a></div></footer>
+<dialog id="player" aria-labelledby="playing"><div class="modal-top"><h3 id="playing"></h3><button aria-label="Закрыть видео" id="close"><svg class="ico"><use href="#x"/></svg></button></div><video controls playsinline preload="none" id="screen"></video>
+<div class="movie-info"><p id="synopsis"></p><a id="saveVideo" download><svg class="ico"><use href="#down"/></svg>Скачать MP4</a></div>
+</dialog>
+<div id="status" role="status" aria-live="polite"></div>
+</body></html>
