@@ -3,14 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Мёртвый эфир VII — Последний рейс | Скачать игру</title>
+<title>Мёртвый эфир VIII — Общая частота | Скачать игру</title>
 <meta name="theme-color" content="#0a0e0e">
-<meta name="description" content="Одиночный шутер о спасателях базы «Маяк» в Припяти. Скачай версию 7.1 для Windows, смотри трейлеры и фильм «Два коротких».">
+<meta name="description" content="Мёртвый эфир VIII — шутер с открытым миром для Windows. Играй один или в отряде до пяти человек. Скачай игру и узнай, как подключить друзей.">
 <link rel="icon" href="images/signal.svg">
 <link rel="preload" as="image" href="images/zone.webp">
-<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/oswald-cyrillic-wght-normal.woff2">
-<link rel="stylesheet" href="main.css">
-<script defer src="station.js"></script>
+<link rel="stylesheet" href="main.css?v=8-fix">
+<script defer src="station.js?v=8-fix"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
@@ -20,6 +19,7 @@
  <symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="m2 5 8-1.3V11H2Zm9.5-1.5L22 2v9H11.5ZM2 12.5h8v7.8L2 19Zm9.5 0H22V22l-10.5-1.5Z"/></symbol>
  <symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
  <symbol id="bars" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+ <symbol id="team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.6"/><path d="M2 20v-1a7 6 0 0 1 14 0v1M15 5a3.5 3.5 0 0 1 0 7m2 2q5 1 5 6"/></symbol>
 </svg>
 <header id="head">
  <div class="wrap top">
@@ -31,23 +31,23 @@
    <a href="#story">История</a>
    <a href="#help">Помощь</a>
   </nav>
-  <a class="download-link" href="files/Dead-Air-7.1.exe" download><svg class="ico"><use href="#down"/></svg>Скачать<span> игру</span></a>
+  <a class="download-link" href="files/Dead-Air-8.exe?v=8-fix" download><svg class="ico"><use href="#down"/></svg>Скачать<span> игру</span></a>
   <button id="hamburger" aria-label="Меню" aria-controls="nav" aria-expanded="false"><svg class="ico"><use href="#bars"/></svg></button>
  </div>
 </header>
 <main>
-<section id="home" class="hero" aria-label="Мёртвый эфир VII">
+<section id="home" class="hero" aria-label="Мёртвый эфир VIII">
  <div class="art"></div>
  <div class="wrap heroInner">
   <div class="lead">
-   <a class="version" href="#updates"><b>Версия 7.1</b><i></i> Последний рейс</a>
-   <h1><img src="images/title.svg" alt="Мёртвый эфир VII" width="500" height="252"></h1>
-   <p>Постапокалиптический шутер с открытым миром. Исследуй Припять, отбивайся от мутантов и спаси десятерых выживших.</p>
+   <a class="version" href="#updates"><b>Версия 8.0</b><i></i> Общая частота</a>
+   <h1><img src="images/title.svg?v=8-fix" alt="Мёртвый эфир VIII" width="500" height="252"></h1>
+   <p>Выходи в Припять один или собери отряд до пяти человек. Ищи выживших, держи связь по рации и помни, что твой голос слышат и мутанты.</p>
    <div class="actions">
-    <a class="btn primary" href="files/Dead-Air-7.1.exe" download><svg class="ico"><use href="#down"/></svg>Скачать игру</a>
-    <button class="btn ghost" data-video="7"><svg class="ico"><use href="#go"/></svg>Смотреть трейлер</button>
+    <a class="btn primary" href="files/Dead-Air-8.exe?v=8-fix" download><svg class="ico"><use href="#down"/></svg>Скачать игру</a>
+    <a class="btn ghost" href="#coop"><svg class="ico"><use href="#team"/></svg>Как играть вместе</a>
    </div>
-   <div class="platform"><svg class="ico"><use href="#win"/></svg>Windows x64 <em></em> 18,8 МБ <em></em> Бесплатно</div>
+   <div class="platform"><svg class="ico"><use href="#win"/></svg>Windows x64 <em></em> 18,9 МБ <em></em> Бесплатно</div>
   </div>
   <button class="radio" id="radio" aria-label="Включить музыку из меню игры" aria-pressed="false" title="Музыка из главного меню">
    <span class="radioicon"><svg class="ico"><use href="#go"/></svg></span>
@@ -80,7 +80,7 @@
    <h2 id="story-title">История</h2>
    <p>Вечером в Припяти разом погасли все окна. Несколько секунд на каждой радиочастоте звучал один и тот же голос. Он повторял адрес гостиницы «Полесье». Потом пришёл первый выброс.</p>
    <p>Тех, кто успел спуститься в подвалы, спасли толстые стены. На улицах остались мутанты, в пустых квартирах зазвонили отключённые телефоны. Спасатели развернули штаб «Маяк» в старой пожарной части.</p>
-   <p>Твой позывной — Ворон. На частоте 144,7 МГц дежурный поймал десять сигналов из Междуречья. Егерь оставил у ворот машину. В баках хватит горючего на последний рейс.</p>
+   <p>На частоте 144,7 МГц дежурный поймал десять сигналов из Междуречья. Егерь оставил у ворот машину. Ты выходишь в эфир, называешь позывной и ждёшь. Один за другим в наушниках отзываются четверо.</p>
    <button class="btn ghost" data-video="film"><svg class="ico"><use href="#go"/></svg>Фильм «Два коротких»</button>
   </div>
  </div>
@@ -88,15 +88,25 @@
 <section class="block wrap help" id="help" aria-labelledby="help-title">
  <h2 id="help-title">Перед выездом</h2>
  <div class="qa">
-  <details open><summary>Как скачать и запустить игру?</summary><p>Скачай <a href="files/Dead-Air-7.1.exe" download>Dead-Air-7.1.exe</a> и запусти файл в 64-разрядной Windows. Устанавливать игру не нужно. Для запуска нужны Microsoft Edge WebView2 Runtime и поддержка WebGL 2. Сюжет, озвучка и музыка уже внутри. Можно играть без интернета.</p></details>
-  <details><summary>Останутся ли сохранения из версии VII?</summary><p>Да. Версия 7.1 использует тот же локальный профиль Windows. Запусти игру под прежней учётной записью на том же компьютере и продолжи кампанию. Профиль хранится в <code>%LOCALAPPDATA%&#92;DeadAir&#92;V7&#92;Profile</code>.</p></details>
+  <details open><summary>Как скачать и запустить игру?</summary><p>Скачай <a href="files/Dead-Air-8.exe?v=8-fix" download>Dead-Air-8.exe</a> и запусти файл в 64-разрядной Windows. Устанавливать игру не нужно. Для запуска нужны Microsoft Edge WebView2 Runtime и поддержка WebGL 2. В одиночку можно играть без интернета.</p></details>
+  <details id="coop"><summary>Как играть вместе?</summary>
+   <p>Скачайте одну версию игры и выберите позывные вверху меню. Для игры из разных домов нужна общая виртуальная локальная сеть или доступный адрес ведущего с портом TCP 42871.</p>
+   <ol><li>Ведущий открывает «Друзья» → «Сеть» → «Создать сеть», выбирает адрес и отправляет друзьям ссылку в личной переписке.</li>
+   <li>Остальные вставляют ссылку во вкладке «Сеть» и нажимают «Подключиться».</li>
+   <li>Во вкладке «Друзья» введи шестизначный код напарника. Когда он примет заявку, нажми «В игру». Пропущенные приглашения ищи во «Входящих».</li></ol>
+   <p>Код дружбы работает внутри одной сети. Ведущий должен оставаться в игре. <a href="files/Dead-Air-8-Guide.txt?v=8-fix" target="_blank" rel="noopener" download>Инструкция для отряда · TXT</a></p>
+  </details>
+  <details><summary>Как работает связь в отряде?</summary><p>Выбери микрофон в настройках звука. Зажми <kbd>V</kbd> для разговора рядом или <kbd>B</kbd> для рации. Рация работает даже между городом и базой. Нажми <kbd>Y</kbd>, чтобы написать в общий чат. Мутанты слышат разговоры.</p></details>
+  <details><summary>Как выехать с базы отрядом?</summary><p>Всю кампанию отряд проходит вместе. В открытом мире можно разделиться. У машины выбери, кто поедет с тобой. Остальные смогут выйти пешком через КПП. Если в отряде трое или больше, штаб не пришлёт подкрепление.</p></details>
+  <details><summary>Что сбросится после финала кампании?</summary><p>Когда ты пройдёшь всю кампанию, игра автоматически сбросит сюжетный прогресс. Ты снова получишь стартовое снаряжение и начальную сумму денег. Покупки, находки и выполненные задания в новую кампанию не перейдут. Позывной, список друзей и настройки сохранятся.</p></details>
+  <details><summary>Что будет с сохранением 7.1?</summary><p>При первом запуске версия VIII подхватит сохранение 7.1 из того же профиля Windows. Дальше прогресс двух версий хранится отдельно.</p></details>
   <details><summary>Как начать спасение выживших?</summary><p>На базе «Маяк» поговори с Егерем и возьми задание. Подойди к машине, нажми <kbd>E</kbd> и выбери «Открытый мир». На карте отмечены дома выживших. Перенеси каждого до машины. У южного КПП нажми <kbd>E</kbd> за рулём, чтобы вернуться. Можно сделать несколько рейсов.</p></details>
   <details><summary>Какие клавиши пригодятся?</summary><div id="keys"></div></details>
   <details><summary>Где переждать выброс?</summary><p>Как только штаб даст предупреждение, ищи на карте ближайшее убежище. Спустись в подвал по указателям и дождись отбоя. В квартире и на станции метро выброс всё равно достанет.</p></details>
  </div>
 </section>
 </main>
-<footer><div class="wrap foot"><a class="brand" href="#home"><img src="images/signal.svg" alt="" width="34" height="34">Мёртвый эфир</a><span>Последний рейс · Версия 7.1</span><a href="#home">Наверх</a></div></footer>
+<footer><div class="wrap foot"><a class="brand" href="#home"><img src="images/signal.svg" alt="" width="34" height="34">Мёртвый эфир</a><span>Общая частота · Версия 8.0</span><a href="#home">Наверх</a></div></footer>
 <dialog id="player" aria-labelledby="playing"><div class="modal-top"><h3 id="playing"></h3><button aria-label="Закрыть видео" id="close"><svg class="ico"><use href="#x"/></svg></button></div><video controls playsinline preload="none" id="screen"></video>
 <div class="movie-info"><p id="synopsis"></p><a id="saveVideo" download><svg class="ico"><use href="#down"/></svg>Скачать MP4</a></div>
 </dialog>
