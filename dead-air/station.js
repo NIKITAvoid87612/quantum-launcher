@@ -3,7 +3,7 @@ const byId=id=>document.getElementById(id);
 const icon=name=>'<svg aria-hidden="true" class="ico"><use href="#'+name+'"/></svg>';
 const editions={'II':2,'III':3,'IV':4,'V':5,'VI':6,'VII':7};
 const releases=[
- ['VIII','Общая частота','squad','Собери отряд до пяти человек. В меню бойцы стоят на улицах выбранного района и не заслоняют боссов. В бою исправлены столкновения с мутантами. После финала прогресс кампании сбрасывается.'],
+ ['VIII','Общая частота','squad','Собери отряд до пяти человек. Ищи улики в трёхэтажных корпусах 12 районов. По звуку выстрелов слышно, где напарник. Вдвоём вы оба увидите высадку «Рубежа». В дороге выбирай одну из двух радиостанций.'],
  ['7.1','Свободный обзор','7-6','Исправлено залипание камеры у края окна. При сбое захвата мыши игра автоматически переходит на резервное управление. В кабине можно сразу повернуть взгляд обратно от упора. Прогресс седьмой версии сохраняется.'],
  ['VII','Последний рейс','7-4','Открытый город вырос до 800 × 800 метров. В метро теперь 12 станций и 36 выходов. Егерь выдаёт 13 заданий, в том числе эвакуацию десятерых выживших. Каждый костюм по-своему выглядит на бойце.'],
  ['VI','Междуречье','6-5','С базы можно выехать в открытый город. Обыскивай квартиры, находи аномалии с помощью детектора и спускайся в метро за редкой добычей. После выброса ищи артефакты и продавай их Чижу.'],
@@ -42,9 +42,9 @@ function selectVersion(i){
  const [v,title,pic,body]=releases[i];
  [...versions.children].forEach((el,k)=>el.setAttribute('aria-pressed',i===k));
  const movie=editions[v];
- const action=v==='VIII'?'<a class="btn primary" href="files/Dead-Air-8.exe?v=8-fix" download>'+icon('down')+' Скачать 8.0</a>':movie?'<button class="btn ghost" data-video="'+movie+'">'+icon('go')+' Смотреть трейлер</button>':v==='I'?'<a href="images/first.jpg" target="_blank" rel="noopener" class="btn ghost">Кадр из первой версии</a>':'<button class="btn ghost" data-video="7">'+icon('go')+' Трейлер VII</button>';
+ const action=v==='VIII'?'<a class="btn primary" href="files/Dead-Air-8.exe?v=8-convoy" download>'+icon('down')+' Скачать 8.0</a>':movie?'<button class="btn ghost" data-video="'+movie+'">'+icon('go')+' Смотреть трейлер</button>':v==='I'?'<a href="images/first.jpg" target="_blank" rel="noopener" class="btn ghost">Кадр из первой версии</a>':'<button class="btn ghost" data-video="7">'+icon('go')+' Трейлер VII</button>';
  byId('release').classList.toggle('squad',v==='VIII');
- byId('release').innerHTML='<img loading="lazy" src="images/'+pic+'.jpg?v=8-fix" alt=""><div class="release-meta">'+(i?'Версия '+v:'Версия 8.0 · Актуальная')+'</div><h3>'+title+'</h3><p>'+body+'</p>'+action;
+ byId('release').innerHTML='<img loading="lazy" src="images/'+pic+'.jpg?v=8-convoy" alt=""><div class="release-meta">'+(i?'Версия '+v:'Версия 8.0 · Актуальная')+'</div><h3>'+title+'</h3><p>'+body+'</p>'+action;
 }
 [...versions.children].forEach((b,i)=>b.onclick=()=>selectVersion(i));selectVersion(0);
 const radio=byId('radio'),theme=byId('theme');
@@ -89,7 +89,7 @@ function highlight(){
  for(let [a] of navEntries)if(a===active){if(!a.hasAttribute('aria-current'))a.setAttribute('aria-current','location')}else a.removeAttribute('aria-current')
 }
 addEventListener('scroll',highlight,{passive:true});addEventListener('resize',highlight);highlight();
-byId('keys').innerHTML=[['WASD','Движение и вождение'],['Shift','Бег или ускорение'],['E','Действие'],['F3','Смена камеры'],['ЛКМ','Огонь'],['ПКМ','Прицел'],['1–3','Оружие'],['R','Перезарядка'],['4','Детектор'],['5','Связь со штабом'],['V','Голос рядом'],['B','Рация отряда'],['Y','Чат отряда'],['F6 / F7','Принять / отклонить'],['U','Удар или смена хвата'],['N','Бронепластины'],['H','Аптечка'],['Q','Бросить болт'],['M','Карта'],['L','Журнал заданий'],['I','Рюкзак'],['Esc','Пауза']].map(([key,name])=>'<div><kbd>'+key+'</kbd>'+name+'</div>').join('');
+byId('keys').innerHTML=[['WASD','Движение и вождение'],['Shift','Бег или ускорение'],['E','Действие'],['F3','Смена камеры'],['ЛКМ','Огонь'],['ПКМ','Прицел'],['1–3','Оружие'],['R','Перезарядка'],['4','Детектор'],['5','Связь со штабом'],['V','Голос рядом'],['B','Голосовая рация'],['K','Авторадио'],['J','Приказ подмоге'],['Y','Чат отряда'],['F6 / F7','Принять / отклонить'],['U','Удар или смена хвата'],['N','Бронепластины'],['H','Аптечка'],['Q','Бросить болт'],['M','Карта'],['L','Журнал заданий'],['I','Рюкзак'],['Esc','Пауза']].map(([key,name])=>'<div><kbd>'+key+'</kbd>'+name+'</div>').join('');
 
 const coop=byId('coop');
 function openCoop(){

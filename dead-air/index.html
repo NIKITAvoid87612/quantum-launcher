@@ -8,8 +8,8 @@
 <meta name="description" content="Мёртвый эфир VIII — шутер с открытым миром для Windows. Играй один или в отряде до пяти человек. Скачай игру и узнай, как подключить друзей.">
 <link rel="icon" href="images/signal.svg">
 <link rel="preload" as="image" href="images/zone.webp">
-<link rel="stylesheet" href="main.css?v=8-fix">
-<script defer src="station.js?v=8-fix"></script>
+<link rel="stylesheet" href="main.css?v=8-convoy">
+<script defer src="station.js?v=8-convoy"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
@@ -31,7 +31,7 @@
    <a href="#story">История</a>
    <a href="#help">Помощь</a>
   </nav>
-  <a class="download-link" href="files/Dead-Air-8.exe?v=8-fix" download><svg class="ico"><use href="#down"/></svg>Скачать<span> игру</span></a>
+  <a class="download-link" href="files/Dead-Air-8.exe?v=8-convoy" download><svg class="ico"><use href="#down"/></svg>Скачать<span> игру</span></a>
   <button id="hamburger" aria-label="Меню" aria-controls="nav" aria-expanded="false"><svg class="ico"><use href="#bars"/></svg></button>
  </div>
 </header>
@@ -41,13 +41,13 @@
  <div class="wrap heroInner">
   <div class="lead">
    <a class="version" href="#updates"><b>Версия 8.0</b><i></i> Общая частота</a>
-   <h1><img src="images/title.svg?v=8-fix" alt="Мёртвый эфир VIII" width="500" height="252"></h1>
+   <h1><img src="images/title.svg?v=8-convoy" alt="Мёртвый эфир VIII" width="500" height="252"></h1>
    <p>Выходи в Припять один или собери отряд до пяти человек. Ищи выживших, держи связь по рации и помни, что твой голос слышат и мутанты.</p>
    <div class="actions">
-    <a class="btn primary" href="files/Dead-Air-8.exe?v=8-fix" download><svg class="ico"><use href="#down"/></svg>Скачать игру</a>
+    <a class="btn primary" href="files/Dead-Air-8.exe?v=8-convoy" download><svg class="ico"><use href="#down"/></svg>Скачать игру</a>
     <a class="btn ghost" href="#coop"><svg class="ico"><use href="#team"/></svg>Как играть вместе</a>
    </div>
-   <div class="platform"><svg class="ico"><use href="#win"/></svg>Windows x64 <em></em> 18,9 МБ <em></em> Бесплатно</div>
+   <div class="platform"><svg class="ico"><use href="#win"/></svg>Windows x64 <em></em> 24,5 МБ <em></em> Бесплатно</div>
   </div>
   <button class="radio" id="radio" aria-label="Включить музыку из меню игры" aria-pressed="false" title="Музыка из главного меню">
    <span class="radioicon"><svg class="ico"><use href="#go"/></svg></span>
@@ -88,16 +88,20 @@
 <section class="block wrap help" id="help" aria-labelledby="help-title">
  <h2 id="help-title">Перед выездом</h2>
  <div class="qa">
-  <details open><summary>Как скачать и запустить игру?</summary><p>Скачай <a href="files/Dead-Air-8.exe?v=8-fix" download>Dead-Air-8.exe</a> и запусти файл в 64-разрядной Windows. Устанавливать игру не нужно. Для запуска нужны Microsoft Edge WebView2 Runtime и поддержка WebGL 2. В одиночку можно играть без интернета.</p></details>
+  <details open><summary>Как скачать и запустить игру?</summary><p>Скачай <a href="files/Dead-Air-8.exe?v=8-convoy" download>Dead-Air-8.exe</a> и запусти файл в 64-разрядной Windows. Устанавливать игру не нужно. Для запуска нужны Microsoft Edge WebView2 Runtime и поддержка WebGL 2. В одиночку можно играть без интернета.</p></details>
   <details id="coop"><summary>Как играть вместе?</summary>
    <p>Скачайте одну версию игры и выберите позывные вверху меню. Для игры из разных домов нужна общая виртуальная локальная сеть или доступный адрес ведущего с портом TCP 42871.</p>
-   <ol><li>Ведущий открывает «Друзья» → «Сеть» → «Создать сеть», выбирает адрес и отправляет друзьям ссылку в личной переписке.</li>
+   <ol><li>Ведущий открывает «Друзья» → «Сеть» → «Создать сеть», выбирает адрес и отправляет ссылку друзьям в личной переписке. Если играете через Radmin VPN, ведущему нужно выбрать в списке адрес Radmin.</li>
    <li>Остальные вставляют ссылку во вкладке «Сеть» и нажимают «Подключиться».</li>
    <li>Во вкладке «Друзья» введи шестизначный код напарника. Когда он примет заявку, нажми «В игру». Пропущенные приглашения ищи во «Входящих».</li></ol>
-   <p>Код дружбы работает внутри одной сети. Ведущий должен оставаться в игре. <a href="files/Dead-Air-8-Guide.txt?v=8-fix" target="_blank" rel="noopener" download>Инструкция для отряда · TXT</a></p>
+   <p>Код дружбы работает внутри одной сети. Ведущий должен оставаться в игре. <a href="files/Dead-Air-8-Guide.txt?v=8-convoy" target="_blank" rel="noopener" download>Инструкция для отряда · TXT</a></p>
   </details>
-  <details><summary>Как работает связь в отряде?</summary><p>Выбери микрофон в настройках звука. Зажми <kbd>V</kbd> для разговора рядом или <kbd>B</kbd> для рации. Рация работает даже между городом и базой. Нажми <kbd>Y</kbd>, чтобы написать в общий чат. Мутанты слышат разговоры.</p></details>
-  <details><summary>Как выехать с базы отрядом?</summary><p>Всю кампанию отряд проходит вместе. В открытом мире можно разделиться. У машины выбери, кто поедет с тобой. Остальные смогут выйти пешком через КПП. Если в отряде трое или больше, штаб не пришлёт подкрепление.</p></details>
+  <details><summary>Как работает связь в отряде?</summary><p>Выбери микрофон в настройках звука. Зажми <kbd>V</kbd> для разговора рядом или <kbd>B</kbd> для голосовой связи по рации. Рация работает даже между городом и базой. Нажми <kbd>Y</kbd>, чтобы написать в общий чат. Мутанты слышат разговоры.</p></details>
+  <details><summary>Как выехать с базы отрядом?</summary><p>Всю кампанию отряд проходит вместе. В открытом мире можно разделиться. У машины выбери, кто поедет с тобой. Водитель сидит слева, передний пассажир справа, остальные в кузове. Кто остался на базе, может выйти пешком через КПП.</p></details>
+  <details><summary>Как вызвать подмогу?</summary><p>Нажми <kbd>5</kbd>, выбери «Вызвать подмогу» и укажи транспорт. Если вы с напарником в одной локации, оба увидите, как трое бойцов спускаются с вертолёта или выходят из броневика. Клавиша <kbd>J</kbd> меняет приказ. Если в отряде трое или больше, штаб не пришлёт подкрепление.</p></details>
+  <details><summary>Как найти кристалл в кампании?</summary><p>В каждом из 12 районов есть трёхэтажный корпус. Осмотри пустое гнездо, найди две улики и определи порядок подключения трёх узлов. Удерживай последний узел до конца расшифровки. В передаче будет короткая подсказка о тайнике. Точной метки на карте не будет.</p></details>
+  <details><summary>Как включить музыку в машине?</summary><p>В салоне нажимай <kbd>K</kbd>, чтобы переключаться между «Полуночным рейсом», «Южным трактом» и тишиной. В настройках отдельно регулируются музыка меню, музыка в игре, радио и речь. Чтобы отключить музыку целиком, выбери «Вся музыка» → «Выкл.». Голосовая связь останется доступна.</p></details>
+  <details><summary>Как изменились цены на базе?</summary><p>Покупное оружие у Грома теперь стоит в пять раз дороже, броня у Плиты — в три. Обыскивай ящики на каждом этаже новых корпусов, чтобы пополнить запас патронов и найти деньги.</p></details>
   <details><summary>Что сбросится после финала кампании?</summary><p>Когда ты пройдёшь всю кампанию, игра автоматически сбросит сюжетный прогресс. Ты снова получишь стартовое снаряжение и начальную сумму денег. Покупки, находки и выполненные задания в новую кампанию не перейдут. Позывной, список друзей и настройки сохранятся.</p></details>
   <details><summary>Что будет с сохранением 7.1?</summary><p>При первом запуске версия VIII подхватит сохранение 7.1 из того же профиля Windows. Дальше прогресс двух версий хранится отдельно.</p></details>
   <details><summary>Как начать спасение выживших?</summary><p>На базе «Маяк» поговори с Егерем и возьми задание. Подойди к машине, нажми <kbd>E</kbd> и выбери «Открытый мир». На карте отмечены дома выживших. Перенеси каждого до машины. У южного КПП нажми <kbd>E</kbd> за рулём, чтобы вернуться. Можно сделать несколько рейсов.</p></details>
